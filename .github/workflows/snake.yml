@@ -2,8 +2,9 @@ name: Generate Snake Animation
 
 on:
   # Run automatically every 24 hours
-  schedule:
-    - cron: "0 0 * * *"
+  # Disabled: the profile README no longer shows the contribution snake.
+  # schedule:
+  #   - cron: "0 0 * * *"
   
   # Allows manual trigger
   workflow_dispatch:
