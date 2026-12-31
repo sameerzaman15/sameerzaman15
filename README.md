@@ -1,116 +1,66 @@
-# Hi there! 👋 I'm Sameer Zaman
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=DM+Mono&size=15&pause=1200&color=D85A30&center=true&vCenter=true&width=680&lines=Software+Developer;Building+polished+web+experiences;Exploring+AI%2C+frontend%2C+and+product+thinking)](https://git.io/typing-svg)
-
----
-
-## 👨‍💻 About Me
-
-I’m a developer who enjoys building practical, polished experiences that are useful, elegant, and easy to use. My work sits at the intersection of frontend development, thoughtful product design, and modern web tooling.
-
-- 🔭 Currently building and refining web apps, developer tools, and AI-driven experiments
-- 🎮 Curious about new technologies, creative problem-solving, and continuous learning
-- 🤖 Interested in AI, automation, and intelligent user experiences
-- 📱 Focused on creating fast, clean, and approachable interfaces
-- 💼 Open to collaboration, mentorship, and impactful product work
-- 🧠 Interested in: modern web development, AI workflows, open source, and product thinking
-
----
-
-## ⭐ LATEST PROJECTS
-
-| 🚀 **Portfolio & Product Work** | 🤖 **AI & Bot Experiments** |
-|---|---|
-| **[portfolio](https://github.com/sameerzaman15/portfolio)**<br/>A React-based portfolio that showcases my skills and experience in a crisp, modern format. <br/><br/>![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) | **[rag-custom-chat-bot](https://github.com/sameerzaman15/rag-custom-chat-bot)**<br/>A custom RAG chatbot that uses specific context and data to respond more intelligently and reliably. <br/><br/>![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![LLM](https://img.shields.io/badge/LLM-RAG-8B5CF6?style=flat-square) |
-
----
-
-## 🔥 MORE PROJECTS
-
-| 💎 **[tx-load-runners](https://github.com/sameerzaman15/tx-load-runners)** | 🔄 **[svelte-todo](https://github.com/sameerzaman15/svelte-todo)** | 🧠 **[chatbot](https://github.com/sameerzaman15/chatbot)** |
-|---|---|---|
-| A modern refresh of an older website into a cleaner, more up-to-date experience. | A todo app built with Svelte and Tailwind CSS, focused on simplicity and clear state handling. | A JavaScript-based chatbot project exploring interactive user experiences. |
-| ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) | ![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white) | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222) |
-
-| 📧 **[medshare](https://github.com/sameerzaman15/medshare)** | 🩺 **[first-contributions](https://github.com/sameerzaman15/first-contributions)** | 🧮 **[sameerzaman15](https://github.com/sameerzaman15/sameerzaman15)** |
-|---|---|---|
-| A project focused on sharing and presenting ideas through a clean web experience. | An open-source contribution project aimed at helping beginners take their first steps. | This profile repository, created to showcase my work and developer identity. |
-| ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) | ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) | ![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white) |
-
-> 👉 These are some of my live repositories and ongoing experiments.
-
----
-
-## 🏆 HIGHLIGHTS
-
-| 🎯 Product-minded development | 🤖 AI curiosity | 📱 Clean user interfaces | 🌐 Modern web thinking |
-|---|---|---|---|
-| I enjoy building solutions that feel thoughtful, useful, and well-crafted | I’m always exploring smarter ways to automate and enhance everyday workflows | I care about intuitive experiences and polished interaction design | I like working with modern tools that make development faster and cleaner |
-
----
-
-## 📊 GITHUB STATS
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sameerzaman15&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=D85A30&icon_color=D85A30&text_color=c9d1d9" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sameerzaman15&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=D85A30&text_color=c9d1d9" alt="Top Languages" />
+<p>
+<a href="https://sameer-zaman.vercel.app">
+  <img src="./assets/banner.svg" width="100%" alt="Sameer Zaman. Production AI systems and full-stack software, built to ship." />
+</a>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=sameerzaman15&theme=tokyonight&hide_border=true&background=0d1117&ring=D85A30&fire=D85A30&currStreakLabel=D85A30" alt="GitHub Streak" />
+  <a href="https://sameer-zaman.vercel.app"><b>Portfolio ↗</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/sameer2095/"><b>LinkedIn ↗</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:sameer.uzzamans@gmail.com"><b>Email ↗</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://sameer-zaman.vercel.app/cv/Sameer_Zaman_AI_Engineer_CV.pdf"><b>Curriculum Vitae ↗</b></a>
 </p>
 
----
+**Now:** Open to AI Engineer and Forward Deployed Engineer roles (remote, UAE, KSA, PK).
 
-## 🐍 CONTRIBUTION SNAKE
+I'm an AI Engineer and full-stack developer based in Islamabad. I work across the stack, from document retrieval and LLM integration to backend services, user interfaces and deployment.
 
-![github contribution grid snake animation](https://github.com/sameerzaman15/sameerzaman15/raw/output/github-contribution-grid-snake-dark.svg)
-
----
-
-## 🛠 TECH STACK
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Frameworks & Libraries**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white)
-
-**Developer Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-
----
-
-## 📫 CONNECT WITH ME
-
-<p align="center">
-  <a href="https://github.com/sameerzaman15">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/sameer2095/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
+<p>
+<a href="https://citewise-demo.vercel.app">
+  <img src="./assets/citewise.svg" width="100%" alt="Citewise, a citation-grounded document Q&amp;A application. Pipeline: ingest, chunk, embed, retrieve, cite." />
+</a>
 </p>
 
----
+Ask a document a question and get a streamed answer linked to the passages it came from. If no passage meets the relevance threshold, Citewise says it couldn't find an answer instead of calling the language model. Citewise is a portfolio concept demo.
+
+`Next.js` `TypeScript` `Transformers.js` `Groq` `AI SDK` `Vitest` `Playwright`
+
+**[Try the live demo ↗](https://citewise-demo.vercel.app)** &nbsp; · &nbsp; [Read how it works ↗](https://citewise-demo.vercel.app/how-it-works) &nbsp; · &nbsp; [View source ↗](https://github.com/sameerzaman15/citewise)
+
+### More projects
+
+<p align="center"><a href="https://bookwell-hazel.vercel.app"><img src="./assets/bookwell.svg" width="49%" alt="Bookwell: appointment booking and client portal with admin and client roles." /></a><a href="https://tidewatch-nine.vercel.app"><img src="./assets/tidewatch.svg" width="49%" alt="Tidewatch: responsive SaaS product landing page built with Next.js." /></a></p>
 
 <p align="center">
-  <i>"Build with purpose, learn with curiosity, and ship with heart."</i>
+  <a href="https://bookwell-hazel.vercel.app"><b>Bookwell demo ↗</b></a> · <a href="https://github.com/sameerzaman15/bookwell">Source</a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://tidewatch-nine.vercel.app"><b>Tidewatch demo ↗</b></a> · <a href="https://github.com/sameerzaman15/tidewatch">Source</a>
+</p>
+
+**[same-email](https://github.com/sameerzaman15/same-email)** is a zero-dependency TypeScript library that normalizes and compares email addresses to help prevent duplicate signups.
+
+### Engineering work
+
+- **PolitiTrack:** Captures live audio with Deepgram, extracts statements and matches them against historical records using LangChain and vector similarity.
+- **AutoCarePK:** A Flutter and Firebase app connecting drivers with nearby mechanics, with live maps and real-time request updates.
+
+### Technical stack
+
+<img src="./assets/stack.svg" width="100%" alt="AI systems: RAG, LLM APIs, MiniLM, LangChain, Deepgram, AWS Textract. Languages: Python, TypeScript, JavaScript, C#, SQL. Full-stack: Next.js, React, Angular, Node.js, NestJS, ASP.NET Core. Data: PostgreSQL, SQL Server, MongoDB, Supabase. Cloud and testing: AWS, Docker, Vercel, GitHub Actions, Vitest, Playwright." />
+
+<p>
+<a href="mailto:sameer.uzzamans@gmail.com">
+  <img src="./assets/contact.svg" width="100%" alt="Let's build something useful. Open to AI Engineer and Forward Deployed Engineer roles." />
+</a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sameerzaman15&color=D85A30&style=flat-square&label=Profile+Views" alt="Profile views" />
+  <a href="mailto:sameer.uzzamans@gmail.com"><b>sameer.uzzamans@gmail.com</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/sameer2095/"><b>Connect on LinkedIn ↗</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://sameer-zaman.vercel.app"><b>Explore my portfolio ↗</b></a>
 </p>
